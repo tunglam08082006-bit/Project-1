@@ -12,16 +12,17 @@ Thư mục này chứa mã nguồn thực nghiệm của đề tài: tiền xử
 Source_Code/
 ├── README.md
 ├── requirements.txt
-├── tien_xu_ly/                     Tuần 4-5, chạy trên máy
-│   ├── run_all.py                  chạy cả 3 bước bên dưới
-│   ├── prepare_data.py             kiểm tra chất lượng, làm sạch, chia 6-2-2 theo nhóm 5-tuple
-│   ├── analyze_details.py          thống kê mô tả (nhãn, đặc trưng, theo ngày)
-│   ├── build_report.py             tạo báo cáo PDF/Markdown và hình của tuần 4-5
-│   └── load_data.py                hàm đọc dữ liệu đã chia
-└── notebooks/                      Chạy trên Google Colab
-    ├── 01_xu_ly_lai_du_lieu.ipynb  xem lại tiền xử lý theo nhận xét của cô (Phần A, B)
-    ├── 02_giam_canh_bao_sai.ipynb  chia theo thời gian, phân tích FP, tối ưu (tuần 8-9)
-    └── 03_xuat_mo_hinh.ipynb       huấn luyện lại cấu hình đã chốt và xuất mô hình (tuần 10-11)
+└── Source_files/
+    ├── tien_xu_ly/                     Tuần 4-5, chạy trên máy
+    │   ├── run_all.py                  chạy cả 3 bước bên dưới
+    │   ├── prepare_data.py             kiểm tra chất lượng, làm sạch, chia 6-2-2 theo nhóm 5-tuple
+    │   ├── analyze_details.py          thống kê mô tả (nhãn, đặc trưng, theo ngày)
+    │   ├── build_report.py             tạo báo cáo PDF/Markdown và hình của tuần 4-5
+    │   └── load_data.py                hàm đọc dữ liệu đã chia
+    └── notebooks/                      Chạy trên Google Colab
+        ├── 01_xu_ly_lai_du_lieu.ipynb  xem lại tiền xử lý theo nhận xét của cô (Phần A, B)
+        ├── 02_giam_canh_bao_sai.ipynb  chia theo thời gian, phân tích FP, tối ưu (tuần 8-9)
+        └── 03_xuat_mo_hinh.ipynb       huấn luyện lại cấu hình đã chốt và xuất mô hình (tuần 10-11)
 ```
 
 ## 1. Chuẩn bị
@@ -49,7 +50,7 @@ Trên Google Colab đã có sẵn hầu hết thư viện. Nếu phiên bản kh
 ## 2. Chạy tiền xử lý (tuần 4-5)
 
 ```bash
-cd tien_xu_ly
+cd Source_files/tien_xu_ly
 python run_all.py --input <duong_dan>/NF-UNSW-NB15-v3.csv --dictionary <duong_dan>/NetFlow_v3_Features.csv --output ket_qua
 ```
 
@@ -58,7 +59,7 @@ Chương trình lần lượt: kiểm tra chất lượng dữ liệu, bỏ 14.8
 ## 3. Chạy các notebook trên Colab
 
 1. Tạo thư mục `MyDrive/Project1_v3/` trên Google Drive, chép vào đó file `NF-UNSW-NB15-v3.csv` và 3 file `train/validation/test.csv.gz` ở bước 2 (trong `ket_qua/data/`).
-2. Mở notebook trên Colab (File → Upload notebook), chọn Runtime → Run all. Notebook sẽ hỏi quyền truy cập Drive.
+2. Mở các notebook trong `Source_files/notebooks/` trên Colab (File → Upload notebook), chọn Runtime → Run all. Notebook sẽ hỏi quyền truy cập Drive.
 3. Chạy theo thứ tự:
 
 | Notebook | Nội dung | Thời gian (CPU) |
